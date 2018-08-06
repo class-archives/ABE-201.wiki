@@ -1,13 +1,13 @@
-Exams
+[Exams](https://github.com/class-archives/ABE-201/wiki/Exams)
 
-Group Work
+[Group Work](https://github.com/class-archives/ABE-201/wiki/Group_Work)
 
-Homework
+[Homework](https://github.com/class-archives/ABE-201/wiki/Homework)
 
-Honors
+[Honors](https://github.com/class-archives/ABE-201/wiki/Honors)
 
-Lectures
+[Lectures](https://github.com/class-archives/ABE-201/wiki/Lectures)
 
-Reference Sheets
+[Reference Sheets](https://github.com/class-archives/ABE-201/wiki/Referenece-Sheets)
 
-Syllabus
+[Syllabus](https://github.com/class-archives/ABE-201/wiki/Syllabus)
